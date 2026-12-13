@@ -4,475 +4,392 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hemanth K R | AI Data Engineer</title>
-    <!-- Premium Plain Font -->
+    <meta name="description" content="Hemanth K R, data and AI engineer. Data pipelines, data models, observability and AI agents.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hemanth2332.github.io/">
+    <meta property="og:title" content="Hemanth K R | AI Data Engineer">
+    <meta property="og:description" content="Data and AI engineer. Data pipelines, data models, observability and AI agents.">
+    <meta property="og:image" content="https://hemanth2332.github.io/assets/profile.jpeg">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Mobile Top Navbar -->
+    <!-- Mobile top bar -->
     <header class="mobile-navbar">
-        <div class="brand">
-            <h1 class="brand-name">Hemanth K R</h1>
-            <p class="brand-role">AI Data Engineer</p>
-        </div>
-        <button class="sidebar-toggle" id="sidebarToggle" aria-label="Open Menu">
+        <a class="brand" href="#about">
+            <span class="brand-name">Hemanth K R</span>
+            <span class="brand-role">AI Data Engineer</span>
+        </a>
+        <button class="sidebar-toggle" id="sidebarToggle" aria-label="Open menu">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg>
         </button>
     </header>
 
     <!-- Sidebar -->
     <aside class="sidebar" id="sidebar">
-        <!-- Close Button (Inner button for mobile view drawer) -->
-        <button class="sidebar-close-inner" id="sidebarCloseInner" aria-label="Close Sidebar">
+        <button class="sidebar-close-inner" id="sidebarCloseInner" aria-label="Close menu">
             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" x2="6" y1="6" y2="18"></line><line x1="6" x2="18" y1="6" y2="18"></line></svg>
         </button>
 
         <div class="sidebar-header">
-            <div class="header-text">
-                <h1 class="sidebar-title">~/Hemanth</h1>
-                <p class="role">Python • SQL • Linux</p>
-            </div>
+            <p class="sidebar-title">~/Hemanth</p>
+            <p class="role">Python • SQL • Linux</p>
         </div>
 
-        <nav class="sidebar-nav">
+        <nav class="sidebar-nav" aria-label="Sections">
             <ul>
+                <li><a href="#about" class="nav-link active"><span class="nav-num">00</span>About</a></li>
+                <li><a href="#experience" class="nav-link"><span class="nav-num">01</span>Experience</a></li>
+                <li><a href="#systems" class="nav-link"><span class="nav-num">02</span>Systems</a></li>
+                <li><a href="#projects" class="nav-link"><span class="nav-num">03</span>Projects</a></li>
+                <li><a href="#skills" class="nav-link"><span class="nav-num">04</span>Skills</a></li>
+                <li><a href="#education" class="nav-link"><span class="nav-num">05</span>Education</a></li>
+                <li><a href="#contact" class="nav-link"><span class="nav-num">06</span>Contact</a></li>
+            </ul>
+        </nav>
+
+    </aside>
+
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <main class="main-content" id="mainContent">
+
+        <!-- About -->
+        <section id="about" class="content-section hero">
+            <div class="hero-inner">
+                <div class="hero-content">
+                    <div class="hero-intro">
+                        <img src="assets/profile.jpeg" alt="Hemanth K R" class="hero-avatar">
+                        <span class="hero-status">AI Data Engineer at Third I</span>
+                    </div>
+                    <h1 class="hero-name">Hemanth K R</h1>
+                    <p class="hero-bio">I'm a data and AI engineer. I've been building AI projects for years, from deep learning models written from scratch to LLM agents. Day to day, I build and run data pipelines and data models.</p>
+                    <p class="hero-aside">Linux for life. I use Arch, btw.</p>
+
+                    <div class="hero-links">
+                        <a href="https://github.com/Hemanth2332" target="_blank" rel="noopener">GitHub</a>
+                        <a href="https://www.linkedin.com/in/hemanthrajakumar/" target="_blank" rel="noopener">LinkedIn</a>
+                        <a href="mailto:ktrhemanthh@gmail.com">Email</a>
+                        <a href="assets/Hemanth_KR_AI_Data_Engineer_Resume.pdf" target="_blank" rel="noopener" class="primary">Resume ↗</a>
+                    </div>
+                </div>
+
+                <div class="hero-terminal">
+                    <div class="term">
+                        <div class="term-bar">
+                            <span class="term-dot"></span>
+                            <span class="term-dot"></span>
+                            <span class="term-dot"></span>
+                            <span class="term-title">hemanth@arch: ~</span>
+                        </div>
+                        <div class="term-body" id="termBody">
+                            <div id="termOutput"></div>
+                            <form class="term-line" id="termForm" autocomplete="off">
+                                <label for="termInput" class="term-prompt"><span class="tp-user">hemanth@arch</span>:<span class="tp-path">~</span>$</label>
+                                <input id="termInput" class="term-input" type="text" spellcheck="false" autocapitalize="off" aria-label="Terminal command">
+                            </form>
+                        </div>
+                        <div class="term-chips" id="termChips" aria-label="Quick commands">
+                            <button type="button" data-cmd="github">github</button>
+                            <button type="button" data-cmd="neofetch">neofetch</button>
+                            <button type="button" data-cmd="help">help</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section id="experience" class="content-section">
+            <div class="section-head">
+                <span class="section-num">01</span>
+                <h2>Experience</h2>
+            </div>
+
+            <div class="timeline">
+                <article class="tl-item">
+                    <header class="tl-head">
+                        <h3>Third I</h3>
+                        <span class="tl-dates">Jul 2025 – Present</span>
+                    </header>
+
+                    <div class="tl-role">
+                        <div class="tl-role-head">
+                            <h4>AI Data Engineer</h4>
+                            <span>Jul 2026 – Present</span>
+                        </div>
+                        <ul>
+                            <li>Design and build the data models, and manage, monitor and fix the pipelines that feed them, along with building new data products.</li>
+                            <li>Own and maintain the company's GCP infrastructure, after migrating compute, storage and database workloads from AWS with minimal downtime and zero data loss.</li>
+                            <li>Designed a data observability platform with Grafana, Prometheus and GCP Cloud Monitoring that tracks health, errors, logs, governance and data quality for 30+ production pipelines.</li>
+                            <li>Developed a multi-agent Google Ads analytics system that finds wasted ad spend, detects keyword fatigue and recommends optimisations.</li>
+                            <li>Built and deployed an AI deep agent that reviews pull requests through GitHub Actions. The internal team now uses it regularly.</li>
+                        </ul>
+                    </div>
+
+                    <div class="tl-role">
+                        <div class="tl-role-head">
+                            <h4>AI Data Engineer Intern</h4>
+                            <span>Jul 2025 – May 2026</span>
+                        </div>
+                        <ul>
+                            <li>Engineered 30 ETL pipelines with Airbyte, Mage AI, Python, PostgreSQL and GCS, processing 100,000+ advertising records a day from several marketing APIs.</li>
+                            <li>Built medallion-based models for Facebook and Google Ads data from stakeholder reporting needs, creating a reusable base for analytics and agent workflows.</li>
+                            <li>Redesigned the PostgreSQL schema from the ground up, which improved analytical query efficiency by 20%.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="tl-item">
+                    <header class="tl-head">
+                        <h3>Hyundai Motors</h3>
+                        <span class="tl-dates">Jan – Feb 2023</span>
+                    </header>
+
+                    <div class="tl-role">
+                        <div class="tl-role-head">
+                            <h4>AI Intern</h4>
+                        </div>
+                        <ul>
+                            <li>Established an end-to-end data pipeline for 10,000 image samples, covering preprocessing, augmentation and feature extraction for computer vision models.</li>
+                            <li>Developed an ML workflow with a GUI for dataset management, model selection, training orchestration and metric visualisation.</li>
+                            <li>Increased YOLO validation accuracy from 80% to 85% by tuning hyperparameters and applying data augmentation.</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Systems -->
+        <section id="systems" class="content-section">
+            <div class="section-head">
+                <span class="section-num">02</span>
+                <h2>Systems</h2>
+            </div>
+            <p class="section-lead">Simplified views of systems I built at Third I. They first ran on AWS, and I helped move them to GCP. Some internals are left out for confidentiality.</p>
+
+            <div class="systems">
+                <div class="systems-tabs" role="tablist" aria-label="Systems">
+                    <button class="systems-tab active" role="tab" aria-selected="true" aria-controls="sys-ads" id="tab-ads">
+                        <span class="systems-tab-index">A</span>
+                        <span class="systems-tab-text">Multi-agent Ads analytics</span>
+                    </button>
+                    <button class="systems-tab" role="tab" aria-selected="false" aria-controls="sys-obs" id="tab-obs" tabindex="-1">
+                        <span class="systems-tab-index">B</span>
+                        <span class="systems-tab-text">Data observability platform</span>
+                    </button>
+                </div>
+
+                <div class="systems-panel active" role="tabpanel" id="sys-ads" aria-labelledby="tab-ads">
+                    <div class="systems-diagram">
+                        <img src="assets/diagrams/ads-agents.svg" alt="Diagram: Google Ads data flows through Airbyte and Mage ETL into PostgreSQL medallion models and a semantic layer. A deep agent queries the semantic layer, plans the work and delegates to campaign, keyword and other subagents, which run analysis in isolated code sandboxes and report wasted spend and keyword fatigue as recommendations." loading="lazy">
+                    </div>
+                    <p class="scroll-hint">Swipe the diagram to see all of it →</p>
+                    <div class="systems-notes">
+                        <div>
+                            <h4>Problem</h4>
+                            <p>Ad accounts lose budget quietly: campaigns that spend without results, keywords that slowly stop working. Finding them means analysing a lot of campaign and keyword data, every week.</p>
+                        </div>
+                        <div>
+                            <h4>What I built</h4>
+                            <p>A multi-agent system built on the deep agent architecture. A main agent pulls governed metrics from a semantic layer, plans the analysis and delegates to specialised subagents. They run their analysis in isolated code sandboxes, and the results come back as concrete optimisation recommendations.</p>
+                        </div>
+                        <div>
+                            <h4>Stack</h4>
+                            <p class="systems-stack">deepagents · subagents · code sandboxes · PostgreSQL · Airbyte · Mage</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="systems-panel" role="tabpanel" id="sys-obs" aria-labelledby="tab-obs" hidden>
+                    <div class="systems-diagram">
+                        <img src="assets/diagrams/observability.svg" alt="Diagram: Airbyte, Mage and the semantic layer report state into a pipeline state store. Compute hosts are scraped by Prometheus, which writes to a long-term metrics store backed by object storage, and also report to GCP Cloud Monitoring. Grafana reads all three, shows pipeline, infrastructure and data quality dashboards, and sends alerts to the team chat." loading="lazy">
+                    </div>
+                    <p class="scroll-hint">Swipe the diagram to see all of it →</p>
+                    <div class="systems-notes">
+                        <div>
+                            <h4>Problem</h4>
+                            <p>30+ production pipelines across several tools, running on several machines. Each tool has its own UI and logs, and none of them showed the whole picture or told anyone when something broke.</p>
+                        </div>
+                        <div>
+                            <h4>What I built</h4>
+                            <p>A pipeline state store with a custom collector that tracks every Airbyte and Mage pipeline, plus infrastructure metrics and logs through Prometheus, long-term metrics storage and GCP Cloud Monitoring. Grafana dashboards cover pipeline health, infra and data quality, and alert rules notify the team in chat.</p>
+                        </div>
+                        <div>
+                            <h4>Stack</h4>
+                            <p class="systems-stack">Grafana · Prometheus · GCP Cloud Monitoring · PostgreSQL · alerting</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="content-section">
+            <div class="section-head">
+                <span class="section-num">03</span>
+                <h2>Projects</h2>
+            </div>
+
+            <article class="feature">
+                <div class="feature-media">
+                    <img src="assets/project_images/media-search.svg" alt="Illustration of a Creative Studio search: a natural-language query returning matching images, videos and audio." loading="lazy">
+                    <span class="feature-note">Illustration</span>
+                </div>
+                <div class="feature-body">
+                    <p class="eyebrow">Third I · Released product · May 2026</p>
+                    <h3>Creative Studio</h3>
+                    <p>Multimodal search and asset management for images, video and audio, across 10,000+ images and 300+ videos. Uploads are deduplicated in the browser and go straight to storage, then background workers create thumbnails, chunks and Gemini embeddings for semantic search.</p>
+                    <p class="tags">React · Celery · Redis · GCS · pgvector · Gemini Embedding 2 · SAM</p>
+                </div>
+            </article>
+
+            <article class="feature">
+                <a class="feature-media" href="https://github.com/Hemanth2332/agent-docker-sandbox" target="_blank" rel="noopener" aria-label="agent-docker-sandbox on GitHub">
+                    <img src="assets/project_images/agent-docker-sandbox.svg" alt="Agent code in a terminal sending commands into a locked-down container: no network, non-root user, read-only filesystem, resource limits and timeouts." loading="lazy">
+                </a>
+                <div class="feature-body">
+                    <p class="eyebrow">Open source · on PyPI</p>
+                    <h3>agent-docker-sandbox</h3>
+                    <p>A secure, local Docker sandbox for AI agents and a drop-in backend for LangChain deepagents. Every shell command and file operation runs in a locked-down container on your own machine, with no network, a non-root user and a read-only filesystem by default.</p>
+                    <p class="tags">Python · Docker · deepagents · LangGraph</p>
+                    <div class="feature-links">
+                        <a href="https://github.com/Hemanth2332/agent-docker-sandbox" target="_blank" rel="noopener" class="primary">GitHub ↗</a>
+                        <a href="https://pypi.org/project/agent-docker-sandbox/" target="_blank" rel="noopener">PyPI ↗</a>
+                    </div>
+                </div>
+            </article>
+
+            <h3 class="subhead">More projects</h3>
+            <ul class="project-list">
                 <li>
-                    <a href="#about" class="nav-link active">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
-                        <span>About</span>
+                    <a href="https://github.com/Hemanth2332/tuitify" target="_blank" rel="noopener">
+                        <span class="pl-name">Tuitify</span>
+                        <span class="pl-desc">Terminal music player with YouTube discovery and radio-style autoplay</span>
+                        <span class="pl-tags">Python · Textual · ★ 38</span>
+                        <span class="pl-arrow" aria-hidden="true">↗</span>
                     </a>
                 </li>
                 <li>
-                    <a href="#experience" class="nav-link">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
-                        <span>Experience</span>
+                    <a href="https://github.com/Hemanth2332/AI-Customer-Support-Agent" target="_blank" rel="noopener">
+                        <span class="pl-name">AI customer support agent</span>
+                        <span class="pl-desc">Refund support agent that gathers orders and policy, while backend rules make the final call</span>
+                        <span class="pl-tags">LangGraph · Gemini · FastAPI · React</span>
+                        <span class="pl-arrow" aria-hidden="true">↗</span>
                     </a>
                 </li>
                 <li>
-                    <a href="#skills" class="nav-link">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
-                        <span>Skills</span>
+                    <a href="https://github.com/Hemanth2332/Spectral_Aware_GAN" target="_blank" rel="noopener">
+                        <span class="pl-name">Spectral-aware GAN</span>
+                        <span class="pl-desc">DCGAN with a Fourier-space loss for more stable training and sharper images</span>
+                        <span class="pl-tags">PyTorch · DCGAN · FFT</span>
+                        <span class="pl-arrow" aria-hidden="true">↗</span>
                     </a>
                 </li>
                 <li>
-                    <a href="#projects" class="nav-link">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4"></path><path d="m6 8-4 4 4 4"></path><path d="m14.5 4-5 16"></path></svg>
-                        <span>Projects</span>
+                    <a href="https://github.com/Hemanth2332/rembg" target="_blank" rel="noopener">
+                        <span class="pl-name">rembg, from scratch</span>
+                        <span class="pl-desc">Background removal with semantic segmentation, a UNet with a ResNet encoder</span>
+                        <span class="pl-tags">PyTorch · UNet · ResNet</span>
+                        <span class="pl-arrow" aria-hidden="true">↗</span>
                     </a>
                 </li>
                 <li>
-                    <a href="#education" class="nav-link">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path></svg>
-                        <span>Education</span>
+                    <a href="https://github.com/Hemanth2332/pix2pix-recreation" target="_blank" rel="noopener">
+                        <span class="pl-name">Pix2Pix, from scratch</span>
+                        <span class="pl-desc">The Pix2Pix image-to-image model rebuilt in PyTorch with a custom training loop</span>
+                        <span class="pl-tags">PyTorch · UNet · TensorBoard</span>
+                        <span class="pl-arrow" aria-hidden="true">↗</span>
                     </a>
                 </li>
                 <li>
-                    <a href="#contact" class="nav-link">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
-                        <span>Connect</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="assets/Hemanth_KR_AI_Data_Engineer_Resume.pdf" target="_blank" class="nav-link">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6z"/><path d="M14 2v6h6"/><path d="M9 12h6"/><path d="M9 16h6"/><path d="M9 8h3"/></svg>
-                        <span>Resume</span>
+                    <a href="https://github.com/Hemanth2332/fine-tuning-bert-on-fine-food" target="_blank" rel="noopener">
+                        <span class="pl-name">BERT on fine-food reviews</span>
+                        <span class="pl-desc">BERT fine-tuned two ways, full training and LoRA, and compared</span>
+                        <span class="pl-tags">PyTorch · LoRA · Hugging Face</span>
+                        <span class="pl-arrow" aria-hidden="true">↗</span>
                     </a>
                 </li>
             </ul>
-        </nav>
-    </aside>
-
-    <!-- Overlay for closing sidebar on mobile -->
-    <div class="sidebar-overlay" id="sidebarOverlay"></div>
-
-    <!-- Main Content Area -->
-    <main class="main-content" id="mainContent">
-        <!-- About Section -->
-        <section id="about" class="content-section">
-            <div class="about-hero">
-                <div class="hero-content">
-                    <span class="hero-greeting">Hi, I am</span>
-                    <h1 class="hero-name">Hemanth K R</h1>
-                    <p class="hero-role">AI Engineer with Data Engineering Experience</p>
-                    <p class="hero-bio">I build AI-first solutions and also deliver the data engineering foundation that makes them reliable. I design scalable data pipelines, and clean ML workflows, blending engineering rigor with modern AI capabilities.</p>
-                    <p class="hero-role hero-tags">AI | Data Engineering | Linux for life | I use Arch btw</p>
-                    
-                    <div class="hero-socials">
-                        <a href="https://github.com/Hemanth2332" target="_blank" aria-label="GitHub">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
-                        </a>
-                        <a href="https://www.linkedin.com/in/hemanthrajakumar/" target="_blank" aria-label="LinkedIn">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
-                        </a>
-                    </div>
-                </div>
-                <div class="hero-image-container">
-                    <img src="assets\profile.jpeg" alt="Hemanth K R" class="profile-image-hero">
-                </div>
-            </div>
         </section>
 
-        <!-- Experience Section -->
-        <section id="experience" class="content-section">
-            <h2>Experience</h2>
-            <div class="container-fluid">
-                <div class="row g-4">
-                    <!-- Experience Card 1 -->
-                    <div class="col-lg-6 col-md-12">
-                        <div class="card experience-card h-100 shadow-sm">
-                            <div class="card-body d-flex flex-column">
-                                <div class="experience-header mb-3">
-                                    <div class="company-logo company-logo-thirdi">
-                                        <img src="https://thirdi.ai/icons/logo.svg" alt="Third I logo" class="company-logo-img">
-                                    </div>
-                                    <div class="experience-meta">
-                                        <h5 class="company-name">Third I</h5>
-                                        <p class="job-title">AI Data Engineer Intern</p>
-                                    </div>
-                                </div>
-                                <ul class="experience-bullets small mb-3">
-                                    <li>Engineered 4 ETL pipelines using Airbyte, Mage AI, Django, and PostgreSQL on AWS S3 processing over 100K advertising records daily.</li>
-                                    <li>Designed medallion-based data models for marketing analytics, streamlining reporting workflows.</li>
-                                    <li>Enhanced analytical query efficiency by 20% through schema tuning and indexing strategies.</li>
-                                    <li>Collaborated with stakeholders to translate requirements into scalable data pipelines.</li>
-                                </ul>
-                                <div class="experience-footer mt-auto">
-                                    <span class="experience-date">Jul 2025 - Present</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Experience Card 2 -->
-                    <div class="col-lg-6 col-md-12">
-                        <div class="card experience-card h-100 shadow-sm">
-                            <div class="card-body d-flex flex-column">
-                                <div class="experience-header mb-3">
-                                    <div class="company-logo company-logo-hyundai">
-                                        <img src="https://www.hyundai.com/content/dam/hyundai/in/en/images/common/footer_logo_pc.png" alt="Hyundai logo">
-                                    </div>
-                                    <div class="experience-meta">
-                                        <h5 class="company-name">Hyundai Motors</h5>
-                                        <p class="job-title">AI Developer Intern</p>
-                                    </div>
-                                </div>
-                                <ul class="experience-bullets small mb-3">
-                                    <li>Established end-to-end data pipeline for 10K+ image samples with preprocessing and augmentation.</li>
-                                    <li>Developed Dockerized ML workflow with Tkinter interface for dataset management and training orchestration.</li>
-                                    <li>Increased CNN validation accuracy from 80% to 85% through hyperparameter optimization.</li>
-                                </ul>
-                                <div class="experience-footer mt-auto">
-                                    <span class="experience-date">Jan 2023 - Feb 2023</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Skills Section -->
+        <!-- Skills -->
         <section id="skills" class="content-section">
-            <h2>Skills</h2>
-            <div class="container-fluid">
-                <div class="row g-4">
-                    <div class="col-lg-4 col-md-12">
-                        <div class="card skill-card h-100">
-                            <div class="card-body">
-                                <h5 class="card-title">Data Engineering</h5>
-                                <p class="card-text">Apache Airflow, Airbyte, Mage AI, ETL/ELT Pipelines, PostgreSQL, AWS (S3, EC2, ECR, Lambda, Glue, Athena), Docker, Pandas, NumPy</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-md-12">
-                        <div class="card skill-card h-100">
-                            <div class="card-body">
-                                <h5 class="card-title">Machine Learning & AI</h5>
-                                <p class="card-text">PyTorch, TensorFlow, Scikit-learn, Transformers, Computer Vision, RAG, Fine Tuning, Vector Search (PGvector, chromaDB, Faiss, qdrant)</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-md-12">
-                        <div class="card skill-card h-100">
-                            <div class="card-body">
-                                <h5 class="card-title">Programming & Development</h5>
-                                <p class="card-text">Linux, Python, SQL, Go, Java, C++, Bash, React, Git, FastAPI, Nodejs</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+            <div class="section-head">
+                <span class="section-num">04</span>
+                <h2>Skills</h2>
             </div>
+
+            <dl class="skills">
+                <div>
+                    <dt>Data engineering</dt>
+                    <dd>SQL, PostgreSQL, data modelling (medallion), ETL/ELT, Airbyte, Mage, Airflow, pgvector</dd>
+                </div>
+                <div>
+                    <dt>AI &amp; ML</dt>
+                    <dd>LangGraph, LangChain, DeepAgents, RAG, PyTorch, Transformers, computer vision</dd>
+                </div>
+                <div>
+                    <dt>Cloud &amp; infra</dt>
+                    <dd>GCP, AWS, Docker, Grafana, Prometheus, Linux</dd>
+                </div>
+                <div>
+                    <dt>Languages &amp; frameworks</dt>
+                    <dd>Python, Go, FastAPI</dd>
+                </div>
+            </dl>
         </section>
 
-        <!-- Projects Section -->
-        <section id="projects" class="content-section">
-            <h2 class="text-center mb-4">Projects</h2>
-            <div class="container-fluid">
-                <div class="row g-4">
-                    <!-- Project Card 1 -->
-                    <div class="col-lg-4 col-md-6 col-sm-12">
-                        <div class="card project-card h-100 shadow-sm" data-github="https://github.com/your-github/ai-image-search">
-                            <div class="project-card-inner">
-                                <div class="project-card-face project-card-front">
-                                    <img src="assets/project_images/project-image-search.svg" class="card-img-top project-card-img" alt="AI Powered Image Search">
-                                    <div class="card-body d-flex flex-column justify-content-center align-items-start">
-                                        <span class="badge bg-primary mb-2">Client Project</span>
-                                        <h5 class="card-title mb-0">AI Powered Image Search</h5>
-                                        <p class="project-front-summary small text-muted mt-2 mb-0">Semantic image search for ad creative assets.</p>
-                                    </div>
-                                </div>
-                                <div class="project-card-face project-card-back d-flex flex-column justify-content-between p-3">
-                                    <div>
-                                        <h5 class="card-title">AI Powered Image Search</h5>
-                                        <p class="card-text text-muted small mb-3">
-                                            Semantic image search platform with natural language retrieval across 1K+ production images using Gemini embeddings.
-                                        </p>
-                                        <div class="tech-stack mb-3">
-                                            <span class="badge bg-light text-dark">React</span>
-                                            <span class="badge bg-light text-dark">FastAPI</span>
-                                            <span class="badge bg-light text-dark">S3</span>
-                                            <span class="badge bg-light text-dark">Postgres</span>
-                                            <span class="badge bg-light text-dark">Pgvector</span>
-                                        </div>
-                                    </div>
-                                    <div class="d-flex justify-content-between align-items-center">
-                                        <span class="small text-muted">Click to flip back</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project Card 2 -->
-                    <div class="col-lg-4 col-md-6 col-sm-12">
-                        <div class="card project-card h-100 shadow-sm" data-github="https://github.com/Hemanth2332/flight_data_airflow">
-                            <div class="project-card-inner">
-                                <div class="project-card-face project-card-front">
-                                    <img src="assets\project_images\flight_data_analytics.png" class="card-img-top project-card-img img-fit" alt="Flight Data Analytics">
-                                    <div class="card-body d-flex flex-column justify-content-center align-items-start">
-                                        <h5 class="card-title mb-0">Flight Data Analytics</h5>
-                                        <p class="project-front-summary small text-muted mt-2 mb-0">Interactive analytics over flight datasets.</p>
-                                    </div>
-                                </div>
-                                <div class="project-card-face project-card-back d-flex flex-column justify-content-between p-3">
-                                    <div>
-                                        <h5 class="card-title">Flight Data Analytics</h5>
-                                        <p class="card-text text-muted small mb-3">
-                                            Scalable ETL pipelines processing 10K+ records with interactive dashboards and 45% improved query performance.
-                                        </p>
-                                        <div class="tech-stack mb-3">
-                                            <span class="badge bg-light text-dark">Airflow</span>
-                                            <span class="badge bg-light text-dark">Streamlit</span>
-                                            <span class="badge bg-light text-dark">MinIO</span>
-                                            <span class="badge bg-light text-dark">Postgres</span>
-                                            <span class="badge bg-light text-dark">Docker</span>
-                                        </div>
-                                    </div>
-                                    <div class="d-flex justify-content-between align-items-center">
-                                        <a href="https://github.com/Hemanth2332/flight_data_airflow" target="_blank" class="btn btn-outline-primary btn-sm project-github-link">GitHub</a>
-                                        <span class="small text-muted">Click to flip back</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project Card 3 -->
-                    <div class="col-lg-4 col-md-6 col-sm-12">
-                        <div class="card project-card h-100 shadow-sm" data-github="https://github.com/your-github/project-3">
-                            <div class="project-card-inner">
-                                <div class="project-card-face project-card-front">
-                                    <img src="assets/project_images/tuitify.png" class="card-img-top project-card-img img-fit" alt="Tuitify">
-                                    <div class="card-body d-flex flex-column justify-content-center align-items-start">
-                                        <h5 class="card-title mb-0">Tuitify</h5>
-                                        <p class="project-front-summary small text-muted mt-2 mb-0">Terminal-first streaming engine with smart autoplay radio</p>
-                                    </div>
-                                </div>
-                                <div class="project-card-face project-card-back d-flex flex-column justify-content-between p-3">
-                                    <div>
-                                        <h5 class="card-title">Tuitify</h5>
-                                        <p class="card-text text-muted small mb-3">
-                                            Terminal-first music streaming app with YouTube discovery, seamless playback, and intelligent radio-style autoplay.
-
-                                        </p>
-                                        <div class="tech-stack mb-3">
-                                            <span class="badge bg-light text-dark">Python</span>
-                                            <span class="badge bg-light text-dark">VLC</span>
-                                            <span class="badge bg-light text-dark">Textual</span>
-                                        </div>
-                                    </div>
-                                    <div class="d-flex justify-content-between align-items-center">
-                                        <a href="https://github.com/Hemanth2332/tuitify" target="_blank" class="btn btn-outline-primary btn-sm project-github-link">GitHub</a>
-                                        <span class="small text-muted">Click to flip back</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project Card 4 -->
-                    <div class="col-lg-4 col-md-6 col-sm-12">
-                        <div class="card project-card h-100 shadow-sm" data-github="https://github.com/Hemanth2332/rembg">
-                            <div class="project-card-inner">
-                                <div class="project-card-face project-card-front">
-                                    <img src="assets/project_images/rembg.png" class="card-img-top project-card-img" alt="RemBG from scratch">
-                                    <div class="card-body d-flex flex-column justify-content-center align-items-start">
-                                        <h5 class="card-title mb-0">RemBG from scratch</h5>
-                                        <p class="project-front-summary small text-muted mt-2 mb-0">Simple Background remover from scratch Using semantic segmentation</p>
-                                    </div>
-                                </div>
-                                <div class="project-card-face project-card-back d-flex flex-column justify-content-between p-3">
-                                    <div>
-                                        <h5 class="card-title">Rembg</h5>
-                                        <p class="card-text text-muted small mb-3">
-                                            A PyTorch-based deep learning project for automatic image background removal using semantic segmentation
-                                        </p>
-                                        <div class="tech-stack mb-3">
-                                            <span class="badge bg-light text-dark">Pytorch</span>
-                                            <span class="badge bg-light text-dark">UNet</span>
-                                            <span class="badge bg-light text-dark">Tensorboard</span>
-                                            <span class="badge bg-light text-dark">Resnet</span>
-                                        </div>
-                                    </div>
-                                    <div class="d-flex justify-content-between align-items-center">
-                                        <a href="https://github.com/Hemanth2332/rembg" target="_blank" class="btn btn-outline-primary btn-sm project-github-link">GitHub</a>
-                                        <span class="small text-muted">Click to flip back</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project Card 5 -->
-                    <div class="col-lg-4 col-md-6 col-sm-12">
-                        <div class="card project-card h-100 shadow-sm" data-github="https://github.com/Hemanth2332/pix2pix-recreation">
-                            <div class="project-card-inner">
-                                <div class="project-card-face project-card-front">
-                                    <img src="assets/project_images/pix2pix.png" class="card-img-top project-card-img" alt="Pix2Pix from scratch">
-                                    <div class="card-body d-flex flex-column justify-content-center align-items-start">
-                                        <h5 class="card-title mb-0">Pix2Pix from scratch</h5>
-                                        <p class="project-front-summary small text-muted mt-2 mb-0">PyTorch Pix2Pix implementation for image-to-image translation</p>
-                                    </div>
-                                </div>
-                                <div class="project-card-face project-card-back d-flex flex-column justify-content-between p-3">
-                                    <div>
-                                        <h5 class="card-title">Pix2Pix from scratch</h5>
-                                        <p class="card-text text-muted small mb-3">
-                                            A PyTorch implementation of the Pix2Pix image-to-image translation model, built from scratch with custom training loops and architecture.
-                                        </p>
-                                        <div class="tech-stack mb-3">
-                                            <span class="badge bg-light text-dark">Pytorch</span>
-                                            <span class="badge bg-light text-dark">UNet</span>
-                                            <span class="badge bg-light text-dark">Tensorboard</span>
-                                            <span class="badge bg-light text-dark">Pillow</span>
-                                        </div>
-                                    </div>
-                                    <div class="d-flex justify-content-between align-items-center">
-                                        <a href="https://github.com/Hemanth2332/pix2pix-recreation" target="_blank" class="btn btn-outline-primary btn-sm project-github-link">GitHub</a>
-                                        <span class="small text-muted">Click to flip back</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project Card 6 -->
-                    <div class="col-lg-4 col-md-6 col-sm-12">
-                        <div class="card project-card h-100 shadow-sm" data-github="https://github.com/Hemanth2332/fine-tuning-bert-on-fine-food">
-                            <div class="project-card-inner">
-                                <div class="project-card-face project-card-front">
-                                    <img src="assets\project_images\bert_fine_tune.png" class="card-img-top project-card-img" alt="Fine-tuning BERT on fine food data">
-                                    <div class="card-body d-flex flex-column justify-content-center align-items-start">
-                                        <h5 class="card-title mb-0">Fine-tuning BERT on fine food data</h5>
-                                        <p class="project-front-summary small text-muted mt-2 mb-0">Fine-tuning BERT on fine food data</p>
-                                    </div>
-                                </div>
-                                <div class="project-card-face project-card-back d-flex flex-column justify-content-between p-3">
-                                    <div>
-                                        <h5 class="card-title">Fine-tuning BERT on fine food data</h5>
-                                        <p class="card-text text-muted small mb-3">
-                                            Fine-tuned BERT on the Fine Food Reviews dataset, With full model training and lora implementation
-                                        </p>
-                                        <div class="tech-stack mb-3">
-                                            <span class="badge bg-light text-dark">Pytorch</span>
-                                            <span class="badge bg-light text-dark">LoRA</span>
-                                            <span class="badge bg-light text-dark">Hugging Face</span>
-                                            <span class="badge bg-light text-dark">Weights & Biases</span>
-                                        </div>
-                                    </div>
-                                    <div class="d-flex justify-content-between align-items-center">
-                                        <a href="https://github.com/Hemanth2332/fine-tuning-bert-on-fine-food" target="_blank" class="btn btn-outline-primary btn-sm project-github-link">GitHub</a>
-                                        <span class="small text-muted">Click to flip back</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Education Section -->
+        <!-- Education & certifications -->
         <section id="education" class="content-section">
-            <h2>Education</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-header">
-                        <h3>B.Tech in Artificial Intelligence and Data Science</h3>
-                        <span class="timeline-date">Sep 2022 – May 2026</span>
-                    </div>
-                    <p class="timeline-org">Sri Venkateswara College of Engineering</p>
-                    <p class="timeline-meta"><strong>CGPA:</strong> 8.1/10</p>
-                </div>
+            <div class="section-head">
+                <span class="section-num">05</span>
+                <h2>Education</h2>
             </div>
+
+            <div class="edu">
+                <div>
+                    <h3>B.Tech, Artificial Intelligence and Data Science</h3>
+                    <p>Sri Venkateswara College of Engineering · CGPA 8.2/10</p>
+                </div>
+                <span class="edu-dates">2022 – 2026</span>
+            </div>
+
+            <h3 class="subhead">Certifications</h3>
+            <ul class="cert-list">
+                <li><a href="https://learn.nvidia.com/certificates?id=z8FzcqTSStiWh00EqUYiDw" target="_blank" rel="noopener"><span class="cert-name">Building Agentic AI Applications with Large Language Models</span><span class="cert-issuer">NVIDIA</span><span class="pl-arrow" aria-hidden="true">↗</span></a></li>
+                <li><a href="https://academy.langchain.com/certificates/bfsy3cgiyw" target="_blank" rel="noopener"><span class="cert-name">Introduction to LangGraph - Python</span><span class="cert-issuer">LangChain Academy</span><span class="pl-arrow" aria-hidden="true">↗</span></a></li>
+                <li><a href="https://drive.google.com/file/d/17I-2qmf4K65UL8W3V1LjPo3wPmy1af1-/view?usp=sharing" target="_blank" rel="noopener"><span class="cert-name">Databricks Fundamentals Accreditation</span><span class="cert-issuer">Databricks</span><span class="pl-arrow" aria-hidden="true">↗</span></a></li>
+                <li><a href="https://ti-user-certificates.s3.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/e1f09d52-c457-4515-84be-4d8ffd006032-hemanth-kr-fdce07d9-cff3-46d9-b6e8-b0f7cbc697cc-certificate.pdf" target="_blank" rel="noopener"><span class="cert-name">PyTorch and Deep Learning for Decision Makers (LFS116)</span><span class="cert-issuer">Linux Foundation</span><span class="pl-arrow" aria-hidden="true">↗</span></a></li>
+            </ul>
         </section>
 
-        <!-- Contact Section -->
-        <section id="contact" class="content-section">
-            <h2>Connect</h2>
-            <div class="container-fluid">
-                <div class="row">
-                    <div class="col-md-8">
-                        <div class="contact-details">
-                            <div class="contact-item">
-                                <span class="contact-icon" aria-hidden="true">
-                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 6l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 18V8l8 6 8-6v10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                </span>
-                                <a href="mailto:ktrhemanthh@gmail.com">ktrhemanthh@gmail.com</a>
-                            </div>
-                            <div class="contact-item">
-                                <span class="contact-icon" aria-hidden="true">
-                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21s7-4.35 7-10A7 7 0 0 0 5 11c0 5.65 7 10 7 10z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="11" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-                                </span>
-                                <span>Chennai, India</span>
-                            </div>
-                            <div class="contact-item">
-                                <span class="contact-icon" aria-hidden="true">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.372 0 0 5.372 0 12c0 5.303 3.438 9.8 8.205 11.387.6.113.82-.26.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.757-1.333-1.757-1.09-.745.083-.73.083-.73 1.205.085 1.84 1.236 1.84 1.236 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.605-2.665-.305-5.466-1.333-5.466-5.93 0-1.31.468-2.38 1.235-3.22-.123-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.3 1.23a11.51 11.51 0 0 1 3.002-.404c1.02.005 2.045.138 3.003.404 2.29-1.552 3.296-1.23 3.296-1.23.653 1.653.242 2.874.12 3.176.77.84 1.233 1.91 1.233 3.22 0 4.61-2.804 5.625-5.476 5.92.43.37.823 1.103.823 2.222 0 1.606-.015 2.896-.015 3.286 0 .32.216.694.825.576C20.565 21.795 24 17.298 24 12c0-6.628-5.372-12-12-12z"/></svg>
-                                </span>
-                                <a href="https://github.com/Hemanth2332" target="_blank">github.com/Hemanth2332</a>
-                            </div>
-                            <div class="contact-item">
-                                <span class="contact-icon" aria-hidden="true">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452H17.4V14.87c0-1.327-.027-3.036-1.85-3.036-1.853 0-2.136 1.447-2.136 2.94v5.679H10.32V9h2.953v1.561h.042c.411-.778 1.418-1.598 2.919-1.598 3.122 0 3.699 2.055 3.699 4.728v6.761zM5.337 7.433c-.951 0-1.722-.77-1.722-1.72 0-.95.771-1.72 1.722-1.72.951 0 1.721.77 1.721 1.72 0 .95-.77 1.72-1.721 1.72zm1.426 13.019H3.91V9h2.853v11.452zM22.225 0H1.771C.792 0 0 .771 0 1.723v20.555C0 23.227.792 24 1.771 24h20.451C23.208 24 24 23.227 24 22.278V1.723C24 .771 23.208 0 22.225 0z"/></svg>
-                                </span>
-                                <a href="https://www.linkedin.com/in/hemanthrajakumar/" target="_blank">linkedin.com/in/hemanthrajakumar</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+        <!-- Contact -->
+        <section id="contact" class="content-section contact">
+            <div class="section-head">
+                <span class="section-num">06</span>
+                <h2>Contact</h2>
             </div>
+            <p class="contact-lead">Working on data or AI problems, or just want to talk Linux? Email is the best way to reach me.</p>
+            <a class="contact-email" href="mailto:ktrhemanthh@gmail.com">ktrhemanthh@gmail.com</a>
+            <div class="contact-links">
+                <a href="https://github.com/Hemanth2332" target="_blank" rel="noopener">GitHub ↗</a>
+                <a href="https://www.linkedin.com/in/hemanthrajakumar/" target="_blank" rel="noopener">LinkedIn ↗</a>
+                <a href="assets/Hemanth_KR_AI_Data_Engineer_Resume.pdf" target="_blank" rel="noopener">Resume ↗</a>
+                <span>Chennai, India</span>
+            </div>
+
+            <footer class="site-footer">
+                <span>© <span id="year">2026</span> Hemanth K R</span>
+                <span>press <kbd>`</kbd> for the terminal</span>
+            </footer>
         </section>
     </main>
 
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- Link to external Javascript file -->
     <script src="script.js"></script>
 </body>
 </html>

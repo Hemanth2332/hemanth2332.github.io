@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" font-family="Inter, 'Segoe UI', system-ui, sans-serif">
+  <defs>
+    <clipPath id="tile"><rect x="0" y="0" width="156" height="88" rx="8"/></clipPath>
+    <linearGradient id="sunset" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fcd9b6"/>
+      <stop offset="1" stop-color="#f4a77f"/>
+    </linearGradient>
+    <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9cff5"/>
+      <stop offset="1" stop-color="#f3c4d6"/>
+    </linearGradient>
+    <linearGradient id="day" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfe3f7"/>
+      <stop offset="1" stop-color="#eef5fb"/>
+    </linearGradient>
+    <linearGradient id="hills" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e6ebe3"/>
+      <stop offset="1" stop-color="#f6efe2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="400" fill="#f4f4f5"/>
+
+  <!-- App window -->
+  <rect x="30" y="26" width="540" height="348" rx="14" fill="#ffffff" stroke="#e4e4e7"/>
+  <circle cx="50" cy="44" r="4" fill="#e4e4e7"/>
+  <circle cx="64" cy="44" r="4" fill="#e4e4e7"/>
+  <circle cx="78" cy="44" r="4" fill="#e4e4e7"/>
+
+  <!-- Search bar -->
+  <rect x="54" y="62" width="492" height="44" rx="22" fill="#fafafa" stroke="#d4d4d8"/>
+  <circle cx="78" cy="82" r="7" fill="none" stroke="#0a0a0a" stroke-width="2"/>
+  <line x1="83" y1="87" x2="88" y2="92" stroke="#0a0a0a" stroke-width="2" stroke-linecap="round"/>
+  <text x="100" y="89" font-size="15" fill="#0a0a0a">dog running on a beach at sunset</text>
+  <rect x="327" y="74" width="1.5" height="20" fill="#0a0a0a"/>
+  <rect x="468" y="70" width="70" height="28" rx="14" fill="#0a0a0a"/>
+  <text x="503" y="88.5" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle">Search</text>
+
+  <!-- Filter chips -->
+  <rect x="54" y="118" width="40" height="24" rx="12" fill="#0a0a0a"/>
+  <text x="74" y="134" font-size="11" fill="#ffffff" text-anchor="middle">All</text>
+  <rect x="100" y="118" width="62" height="24" rx="12" fill="#ffffff" stroke="#e4e4e7"/>
+  <text x="131" y="134" font-size="11" fill="#52525b" text-anchor="middle">Images</text>
+  <rect x="168" y="118" width="58" height="24" rx="12" fill="#ffffff" stroke="#e4e4e7"/>
+  <text x="197" y="134" font-size="11" fill="#52525b" text-anchor="middle">Videos</text>
+  <rect x="232" y="118" width="54" height="24" rx="12" fill="#ffffff" stroke="#e4e4e7"/>
+  <text x="259" y="134" font-size="11" fill="#52525b" text-anchor="middle">Audio</text>
+  <text x="546" y="134" font-size="11" fill="#a1a1aa" text-anchor="end">6 of 10,312 results</text>
+
+  <!-- Row 1 -->
+  <!-- 1: sunset beach, image -->
+  <g transform="translate(54,156)">
+    <g clip-path="url(#tile)">
+      <rect width="156" height="88" fill="url(#sunset)"/>
+      <circle cx="104" cy="50" r="14" fill="#fff4e0"/>
+      <rect y="54" width="156" height="14" fill="#8fb3c9"/>
+      <path d="M0 66 Q40 60 80 66 T156 64 V88 H0Z" fill="#ecd7b4"/>
+      <path d="M46 64 q4 -8 12 -7 l6 -4 l2 4 l-4 3 l2 4 h-3 l-2 -3 h-6 l-3 4 h-3z" fill="#27272a"/>
+    </g>
+    <rect x="110" y="8" width="38" height="18" rx="9" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="129" y="21" font-size="10" font-weight="600" fill="#0a0a0a" text-anchor="middle">0.94</text>
+  </g>
+
+  <!-- 2: dusk beach, video -->
+  <g transform="translate(222,156)">
+    <g clip-path="url(#tile)">
+      <rect width="156" height="88" fill="url(#dusk)"/>
+      <rect y="50" width="156" height="16" fill="#9aa8d6"/>
+      <path d="M0 64 Q60 56 156 66 V88 H0Z" fill="#e7d3c2"/>
+    </g>
+    <circle cx="78" cy="44" r="15" fill="#0a0a0a" fill-opacity="0.7"/>
+    <path d="M73 36 L86 44 L73 52Z" fill="#ffffff"/>
+    <rect x="110" y="8" width="38" height="18" rx="9" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="129" y="21" font-size="10" font-weight="600" fill="#0a0a0a" text-anchor="middle">0.91</text>
+    <rect x="114" y="64" width="34" height="16" rx="4" fill="#0a0a0a" fill-opacity="0.75"/>
+    <text x="131" y="76" font-size="10" fill="#ffffff" text-anchor="middle">0:42</text>
+  </g>
+
+  <!-- 3: day beach, image -->
+  <g transform="translate(390,156)">
+    <g clip-path="url(#tile)">
+      <rect width="156" height="88" fill="url(#day)"/>
+      <rect y="46" width="156" height="14" fill="#a9c9e0"/>
+      <path d="M0 58 Q50 50 100 58 T156 56 V88 H0Z" fill="#f1e2c4"/>
+      <path d="M96 66 q4 -7 11 -6 l5 -4 l2 3 l-3 3 l2 4 h-3 l-2 -3 h-5 l-3 4 h-3z" fill="#3f3f46"/>
+    </g>
+    <rect x="110" y="8" width="38" height="18" rx="9" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="129" y="21" font-size="10" font-weight="600" fill="#0a0a0a" text-anchor="middle">0.88</text>
+  </g>
+
+  <!-- Row 2 -->
+  <!-- 4: audio -->
+  <g transform="translate(54,256)">
+    <rect width="156" height="88" rx="8" fill="#0a0a0a"/>
+    <g fill="#ffffff">
+      <rect x="20" y="40" width="4" height="10" rx="2"/>
+      <rect x="28" y="34" width="4" height="22" rx="2"/>
+      <rect x="36" y="28" width="4" height="34" rx="2"/>
+      <rect x="44" y="36" width="4" height="18" rx="2"/>
+      <rect x="52" y="24" width="4" height="42" rx="2"/>
+      <rect x="60" y="32" width="4" height="26" rx="2"/>
+      <rect x="68" y="38" width="4" height="14" rx="2"/>
+      <rect x="76" y="30" width="4" height="30" rx="2"/>
+      <rect x="84" y="26" width="4" height="38" rx="2"/>
+      <rect x="92" y="34" width="4" height="22" rx="2"/>
+      <rect x="100" y="40" width="4" height="10" rx="2"/>
+    </g>
+    <g fill="#52525b">
+      <rect x="108" y="36" width="4" height="18" rx="2"/>
+      <rect x="116" y="30" width="4" height="30" rx="2"/>
+      <rect x="124" y="38" width="4" height="14" rx="2"/>
+      <rect x="132" y="42" width="4" height="6" rx="2"/>
+    </g>
+    <text x="12" y="78" font-size="10" fill="#a1a1aa">waves_ambience.mp3</text>
+    <rect x="110" y="8" width="38" height="18" rx="9" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="129" y="21" font-size="10" font-weight="600" fill="#0a0a0a" text-anchor="middle">0.83</text>
+  </g>
+
+  <!-- 5: sea, video -->
+  <g transform="translate(222,256)">
+    <g clip-path="url(#tile)">
+      <rect width="156" height="88" fill="url(#sunset)"/>
+      <rect y="40" width="156" height="48" fill="#7f9fb8"/>
+      <path d="M0 52 q20 -6 40 0 t40 0 t40 0 t40 0" fill="none" stroke="#c9d9e5" stroke-width="2"/>
+      <path d="M0 66 q20 -6 40 0 t40 0 t40 0 t40 0" fill="none" stroke="#c9d9e5" stroke-width="2"/>
+    </g>
+    <circle cx="78" cy="44" r="15" fill="#0a0a0a" fill-opacity="0.7"/>
+    <path d="M73 36 L86 44 L73 52Z" fill="#ffffff"/>
+    <rect x="110" y="8" width="38" height="18" rx="9" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="129" y="21" font-size="10" font-weight="600" fill="#0a0a0a" text-anchor="middle">0.79</text>
+    <rect x="114" y="64" width="34" height="16" rx="4" fill="#0a0a0a" fill-opacity="0.75"/>
+    <text x="131" y="76" font-size="10" fill="#ffffff" text-anchor="middle">1:15</text>
+  </g>
+
+  <!-- 6: hills, image -->
+  <g transform="translate(390,256)">
+    <g clip-path="url(#tile)">
+      <rect width="156" height="88" fill="url(#hills)"/>
+      <circle cx="40" cy="30" r="10" fill="#fde7c8"/>
+      <path d="M0 70 L40 40 L70 62 L104 30 L156 68 V88 H0Z" fill="#b9c4b0"/>
+      <path d="M0 80 Q60 66 156 78 V88 H0Z" fill="#98a68f"/>
+    </g>
+    <rect x="110" y="8" width="38" height="18" rx="9" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="129" y="21" font-size="10" font-weight="600" fill="#0a0a0a" text-anchor="middle">0.71</text>
+  </g>
+</svg>

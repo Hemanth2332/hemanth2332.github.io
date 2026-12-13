@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" font-family="Inter, 'Segoe UI', system-ui, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10Z" fill="#0a0a0a"/>
+    </marker>
+  </defs>
+
+  <rect width="600" height="400" fill="#f4f4f5"/>
+
+  <!-- Terminal -->
+  <rect x="30" y="40" width="340" height="320" rx="12" fill="#0a0a0a"/>
+  <circle cx="50" cy="60" r="4.5" fill="#3f3f46"/>
+  <circle cx="64" cy="60" r="4.5" fill="#3f3f46"/>
+  <circle cx="78" cy="60" r="4.5" fill="#3f3f46"/>
+  <text x="200" y="64" font-size="11" fill="#71717a" text-anchor="middle">agent.py</text>
+  <line x1="30" y1="76" x2="370" y2="76" stroke="#27272a"/>
+
+  <g font-family="'JetBrains Mono', Consolas, Menlo, monospace" font-size="12.5" fill="#e4e4e7">
+    <text x="48" y="104"><tspan fill="#c4b5fd">with</tspan> DockerSandbox() <tspan fill="#c4b5fd">as</tspan> sbx:</text>
+    <text x="76" y="126">agent = create_deep_agent(</text>
+    <text x="104" y="148">model=model,</text>
+    <text x="104" y="170">backend=<tspan fill="#93c5fd">sbx</tspan>,</text>
+    <text x="76" y="192">)</text>
+    <text x="76" y="214">agent.invoke(task)</text>
+
+    <text x="48" y="252" fill="#71717a">$ python agent.py</text>
+    <text x="48" y="276" fill="#a1a1aa">› sandbox ready  python:3.13-slim</text>
+    <text x="48" y="298" fill="#a1a1aa">› exec  python sieve.py   0.21s</text>
+    <text x="48" y="320"><tspan fill="#86efac">✓</tspan> primes.txt → /workspace</text>
+    <rect x="48" y="332" width="8" height="15" fill="#e4e4e7"/>
+  </g>
+
+  <!-- Arrow -->
+  <line x1="376" y1="200" x2="402" y2="200" stroke="#0a0a0a" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Container -->
+  <rect x="408" y="62" width="164" height="276" rx="12" fill="#ffffff" stroke="#0a0a0a" stroke-width="1.5" stroke-dasharray="6 4"/>
+
+  <!-- Lock -->
+  <g transform="translate(428,82)">
+    <rect x="0" y="9" width="18" height="14" rx="3" fill="#0a0a0a"/>
+    <path d="M4 9 V6 a5 5 0 0 1 10 0 V9" fill="none" stroke="#0a0a0a" stroke-width="2"/>
+  </g>
+  <text x="454" y="100" font-size="13" font-weight="700" fill="#0a0a0a">container</text>
+  <line x1="424" y1="116" x2="556" y2="116" stroke="#e4e4e7"/>
+
+  <g font-size="12" fill="#3f3f46">
+    <g transform="translate(428,138)">
+      <circle r="7" fill="#0a0a0a"/><path d="M-3 0 l2 2 l4 -4" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+      <text x="16" y="4">no network</text>
+    </g>
+    <g transform="translate(428,166)">
+      <circle r="7" fill="#0a0a0a"/><path d="M-3 0 l2 2 l4 -4" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+      <text x="16" y="4">non-root user</text>
+    </g>
+    <g transform="translate(428,194)">
+      <circle r="7" fill="#0a0a0a"/><path d="M-3 0 l2 2 l4 -4" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+      <text x="16" y="4">read-only rootfs</text>
+    </g>
+    <g transform="translate(428,222)">
+      <circle r="7" fill="#0a0a0a"/><path d="M-3 0 l2 2 l4 -4" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+      <text x="16" y="4">caps dropped</text>
+    </g>
+    <g transform="translate(428,250)">
+      <circle r="7" fill="#0a0a0a"/><path d="M-3 0 l2 2 l4 -4" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+      <text x="16" y="4">512 MB · 1 CPU</text>
+    </g>
+    <g transform="translate(428,278)">
+      <circle r="7" fill="#0a0a0a"/><path d="M-3 0 l2 2 l4 -4" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+      <text x="16" y="4">timeouts + caps</text>
+    </g>
+  </g>
+
+  <rect x="424" y="300" width="132" height="24" rx="6" fill="#f4f4f5"/>
+  <text x="490" y="316" font-family="'JetBrains Mono', Consolas, Menlo, monospace" font-size="11" fill="#52525b" text-anchor="middle">/workspace</text>
+</svg>
